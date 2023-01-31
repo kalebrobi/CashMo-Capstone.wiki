@@ -25,9 +25,6 @@ As a User of Cashmo I want to be able to see all of my transactions, I want to e
 ##  Acceptance Criteria:
 * When a user first logs in, the user will see a list of all the transactions on the home page from the logged-in user as well as any other users that are on the user's favorites, The transactions will state who is sending it and to whom it is being sent. With a comment.
 * The user logged in will have a button on the left side of the screen that reads, Pay or Request. Upon clicking that button the user will be redirected to another page, with a form for making either a payment or a request. The amount, to whom it is being sent and comment are all required fields on the form.
-* If a payment or request is made it will populate the transaction feed on the home page.
-* On the left side of the homepage, there will be another link that will read “Incomplete” this will take the user to another page, that will list any incomplete transactions. 
-* The incomplete transactions page, will list any requests the user has made, that are still pending. And also will list any requests made to the user, which the user receiving the request can either accept or reject.
 
 
 # Comments: 
