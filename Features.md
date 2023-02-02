@@ -1,8 +1,7 @@
 # Payment Methods
 * Logged in users can add a new CC/payment method
 * Logged in user view card on the payment method page
-* Logged in users can edit the card on file
-* Logged in users can Delete the card completely from the account.
+* Logged in users can Delete the card completely from the account and add a new card.
 
 
 
