@@ -15,7 +15,7 @@ As a User of Cashmo I want to upload my payment method details (16-digit credit 
 
 ##  Acceptance Criteria:
 * A user will have a link named Payment Method on the left side of the logged-in page.
-* When that link is clicked, if the user does not have a card already added, an “add a payment method” button will be available when clicked it will open a modal that accepts a 16-digit CC number and a month/year expiration (month and year must be in the future and not before the current date)
+* When that link is clicked, if the user does not have a card already added, an “add a payment method” button will be available when clicked it will open a modal that accepts a 16-digit CC number and 3-digit sec code
 * After the card is added, the Payment method page will show the newly added card. 
 * A user can update said card, by deleting the one in place and adding a new one.
 
